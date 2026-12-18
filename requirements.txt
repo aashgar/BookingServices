@@ -1,0 +1,11 @@
+fastapi
+uvicorn
+grpcio
+grpcio-tools
+strawberry-graphql
+sqlalchemy
+psycopg2-binary
+pydantic
+python-dotenv
+email-validator
+passlib[bcrypt]
